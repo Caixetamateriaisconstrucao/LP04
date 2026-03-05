@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acabamento dos Sonhos | Caixeta Materiais de Construção</title>
+    <meta name="description" content="Pisos, Porcelanatos e Metais para o Acabamento dos Seus Sonhos em Itapaci. Pronta entrega e o melhor parcelamento da região.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Poppins for a modern, clean look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Configuração de Cores Customizadas (Baseado no Azul Caixeta) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        caixeta: {
+                            light: '#e6f0ff',
+                            DEFAULT: '#0056b3', // Azul predominante
+                            dark: '#003d82',
+                            accent: '#25D366', // Verde WhatsApp para conversão
+                        }
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to right bottom, rgba(0, 86, 179, 0.9), rgba(0, 61, 130, 0.8)), url('https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=2069&auto=format&fit=crop')",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Animações suaves */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Efeito de pulso para o botão do WhatsApp */
+        .pulse-whatsapp {
+            animation: pulse-green 2s infinite;
+        }
+
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased font-sans selection:bg-caixeta selection:text-white">
+
+    <!-- HEADER SIMPLIFICADO -->
+    <header class="bg-white shadow-sm sticky top-0 z-40 w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center">
+                <!-- Logo Oficial -->
+                <img src="LOGO - Caixeta-Horizontal.png" alt="Caixeta Materiais de Construção" class="h-10 md:h-12 w-auto object-contain">
+            </div>
+            
+            <a href="https://wa.me/556298296751?text=Ol%C3%A1!%20Acessei%20a%20p%C3%A1gina%20de%20acabamentos%20e%20gostaria%20de%20falar%20com%20um%20especialista%20para%20ver%20o%20cat%C3%A1logo%20e%20fazer%20um%20or%C3%A7amento." target="_blank" class="hidden md:inline-flex items-center justify-center px-6 py-2 border border-transparent text-sm font-medium rounded-full text-white bg-caixeta hover:bg-caixeta-dark transition duration-300 shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                Falar com Especialista
+            </a>
+            
+            <!-- Mobile Menu Button (Optional, keeping it clean for LP) -->
+            <a href="https://wa.me/556298296751?text=Ol%C3%A1!%20Acessei%20a%20p%C3%A1gina%20de%20acabamentos%20e%20gostaria%20de%20falar%20com%20um%20especialista%20para%20ver%20o%20cat%C3%A1logo%20e%20fazer%20um%20or%C3%A7amento." target="_blank" class="md:hidden text-caixeta font-semibold text-sm flex items-center gap-1">
+                <i class="fa-solid fa-phone"></i> Contato
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (Acima da Dobra) -->
+    <section class="relative bg-hero-pattern bg-cover bg-center bg-no-repeat min-h-[85vh] flex items-center pt-10 pb-20 overflow-hidden">
+        <!-- Elemento de design futurista -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-white opacity-10 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-blue-400 opacity-20 blur-3xl"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-3xl">
+                <span class="inline-block py-1 px-3 rounded-full bg-white/20 text-white text-xs font-semibold tracking-wider mb-6 backdrop-blur-sm border border-white/30 fade-in-up">
+                    <i class="fa-solid fa-star text-yellow-300 mr-1"></i> EXCLUSIVIDADE EM ITAPACI
+                </span>
+                
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6 fade-in-up delay-100 drop-shadow-lg">
+                    Pisos, Porcelanatos e Metais para o <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-200 to-white">Acabamento dos Seus Sonhos.</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-blue-100 mb-8 max-w-2xl font-light fade-in-up delay-200">
+                    Sua obra chegou na melhor fase. Transforme seus ambientes com design premium, <strong>sem precisar esperar vir de fora</strong>. Tudo a pronta entrega com condições que cabem no seu bolso.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 fade-in-up delay-300">
+                    <a href="#catalogo" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 border border-transparent text-base font-bold rounded-xl text-caixeta bg-white hover:bg-gray-50 transition duration-300 shadow-[0_10px_25px_-5px_rgba(0,0,0,0.3)] transform hover:-translate-y-1">
+                        ✨ Ver Catálogo e Preços de Pisos
+                    </a>
+                </div>
+
+                <!-- Trust Indicators -->
+                <div class="mt-10 flex items-center gap-6 text-white/80 text-sm font-medium fade-in-up delay-300">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-truck-fast text-xl"></i> Pronta Entrega
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-credit-card text-xl"></i> Em até 12x
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Curva inferior para transição suave -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+            <svg class="relative block w-full h-[50px] md:h-[100px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" fill="#f9fafb"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ARGUMENTOS DE VENDA (Benefícios) -->
+    <section class="py-12 bg-gray-50 relative z-10 -mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-xl shadow-blue-900/5 border border-gray-100 flex flex-col items-center text-center transform transition duration-500 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-caixeta-light rounded-full flex items-center justify-center text-caixeta text-2xl mb-4">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Design Premium</h3>
+                    <p class="text-gray-600 text-sm">As últimas tendências do mercado para deixar sua casa sofisticada e moderna.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-xl shadow-blue-900/5 border border-gray-100 flex flex-col items-center text-center transform transition duration-500 hover:-translate-y-2 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-yellow-400 text-yellow-900 text-xs font-bold px-2 py-1 rounded-bl-lg">MAIS BUSCADO</div>
+                    <div class="w-16 h-16 bg-caixeta-light rounded-full flex items-center justify-center text-caixeta text-2xl mb-4">
+                        <i class="fa-solid fa-box-open"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Pronta Entrega</h3>
+                    <p class="text-gray-600 text-sm">Estoque local em Itapaci. Compre hoje e comece o assentamento sem atrasos na obra.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl p-6 shadow-xl shadow-blue-900/5 border border-gray-100 flex flex-col items-center text-center transform transition duration-500 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-caixeta-light rounded-full flex items-center justify-center text-caixeta text-2xl mb-4">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Parcelamento Fácil</h3>
+                    <p class="text-gray-600 text-sm">Condições flexíveis para que o acabamento dos seus sonhos caiba no seu orçamento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VITRINE DE PRODUTOS (Inspiração) -->
+    <section id="catalogo" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-caixeta font-bold tracking-wide uppercase text-sm mb-2">Vitrine Exclusiva</h2>
+                <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">Inspire-se com Nossos Ambientes</h3>
+                <p class="text-gray-600 text-lg">Soluções completas e sofisticadas para banheiros, cozinhas e áreas de lazer. Veja como sua casa pode ficar.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Produto 1 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/5] mb-4">
+                        <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=1974&auto=format&fit=crop" alt="Porcelanatos de Alto Padrão" class="object-cover w-full h-full transform transition duration-700 group-hover:scale-110" loading="lazy">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-80 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-0 left-0 p-5">
+                            <span class="bg-white text-caixeta text-xs font-bold px-2 py-1 rounded mb-2 inline-block shadow-sm">Tendência</span>
+                            <h4 class="text-white text-xl font-bold">Porcelanatos Grandes Formatos</h4>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm px-1">Amplitude e elegância para salas e áreas gourmet.</p>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/5] mb-4">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1950&auto=format&fit=crop" alt="Torneiras Gourmet e Metais" class="object-cover w-full h-full transform transition duration-700 group-hover:scale-110" loading="lazy">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-80 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-0 left-0 p-5">
+                            <h4 class="text-white text-xl font-bold">Torneiras Gourmet e Metais</h4>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm px-1">O toque de requinte que sua cozinha exige.</p>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/5] mb-4">
+                        <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=2069&auto=format&fit=crop" alt="Cubas Esculpidas e Louças" class="object-cover w-full h-full transform transition duration-700 group-hover:scale-110" loading="lazy">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-80 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-0 left-0 p-5">
+                            <h4 class="text-white text-xl font-bold">Cubas e Louças Sanitárias</h4>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm px-1">Design moderno para banheiros e lavabos.</p>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/5] mb-4">
+                        <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?q=80&w=1958&auto=format&fit=crop" alt="Pisos Amadeirados" class="object-cover w-full h-full transform transition duration-700 group-hover:scale-110" loading="lazy">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-80 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-0 left-0 p-5">
+                            <h4 class="text-white text-xl font-bold">Revestimentos Amadeirados</h4>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm px-1">Aconchego da madeira com a durabilidade do porcelanato.</p>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="https://wa.me/556298296751?text=Ol%C3%A1!%20Acessei%20a%20p%C3%A1gina%20de%20acabamentos%20e%20gostaria%20de%20falar%20com%20um%20especialista%20para%20ver%20o%20cat%C3%A1logo%20e%20fazer%20um%20or%C3%A7amento." target="_blank" class="inline-flex items-center justify-center px-8 py-4 border-2 border-caixeta text-base font-bold rounded-xl text-caixeta bg-white hover:bg-caixeta hover:text-white transition duration-300 shadow-sm">
+                    Ver Catálogo Completo no WhatsApp <i class="fa-brands fa-whatsapp ml-2 text-xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROVA SOCIAL / COPY PERSUASIVA -->
+    <section class="py-20 bg-caixeta-light relative overflow-hidden">
+        <!-- Detalhe de fundo -->
+        <div class="absolute top-1/2 left-0 transform -translate-y-1/2 -translate-x-1/2 w-64 h-64 border-[30px] border-white rounded-full opacity-50"></div>
+        <div class="absolute bottom-0 right-0 transform translate-y-1/3 translate-x-1/3 w-96 h-96 border-[40px] border-caixeta/10 rounded-full"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col lg:flex-row">
+                <div class="lg:w-1/2 p-10 md:p-16 flex flex-col justify-center">
+                    <h3 class="text-3xl font-bold text-gray-900 mb-6">Sua obra não pode parar. Nós garantimos isso.</h3>
+                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                        Sabemos que a fase de acabamento é a mais esperada, mas também a que gera mais ansiedade. Esperar materiais de outras cidades atrasa o pedreiro e gera dores de cabeça.
+                    </p>
+                    <p class="text-gray-600 mb-8 text-lg leading-relaxed font-semibold">
+                        Na <span class="text-caixeta">Caixeta Materiais de Construção</span>, você escolhe o design que sempre sonhou hoje, e nós entregamos para você imediatamente. 
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1 mr-3 text-lg"></i>
+                            <span class="text-gray-700">Atendimento especializado para ajudar na escolha e paginação.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1 mr-3 text-lg"></i>
+                            <span class="text-gray-700">As melhores marcas de acabamento do Brasil.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1 mr-3 text-lg"></i>
+                            <span class="text-gray-700">Garantia de loja física tradicional em Itapaci.</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="lg:w-1/2 bg-cover bg-center min-h-[400px]" style="background-image: url('IMG_0919.png');">
+                    <div class="w-full h-full bg-caixeta/20 backdrop-blur-[2px] flex items-center justify-center p-8 text-center">
+                         <div class="bg-white/95 p-8 rounded-2xl shadow-lg max-w-sm">
+                             <div class="flex justify-center mb-4">
+                                 <i class="fa-solid fa-star text-yellow-400 text-xl"></i>
+                                 <i class="fa-solid fa-star text-yellow-400 text-xl"></i>
+                                 <i class="fa-solid fa-star text-yellow-400 text-xl"></i>
+                                 <i class="fa-solid fa-star text-yellow-400 text-xl"></i>
+                                 <i class="fa-solid fa-star text-yellow-400 text-xl"></i>
+                             </div>
+                             <p class="text-gray-700 italic mb-4">"Encontrei exatamente o porcelanato que vi na revista. O melhor de tudo foi comprar de manhã e de tarde já estar na obra. Atendimento nota 10!"</p>
+                             <p class="font-bold text-gray-900 text-sm">- Cliente Satisfeito, Itapaci-GO</p>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="contato" class="py-20 bg-caixeta text-white text-center px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-5xl font-extrabold mb-6 drop-shadow-md">Pronto para finalizar sua obra com estilo?</h2>
+            <p class="text-xl text-blue-100 mb-10 max-w-2xl mx-auto font-light">
+                Toque no botão abaixo, fale com nossos consultores e solicite um orçamento sem compromisso. É rápido, fácil e direto pelo WhatsApp.
+            </p>
+            
+            <a href="https://wa.me/556298296751?text=Ol%C3%A1!%20Acessei%20a%20p%C3%A1gina%20de%20acabamentos%20e%20gostaria%20de%20falar%20com%20um%20especialista%20para%20ver%20o%20cat%C3%A1logo%20e%20fazer%20um%20or%C3%A7amento." target="_blank" class="inline-flex items-center justify-center px-8 py-5 border border-transparent text-lg font-bold rounded-xl text-white bg-green-500 hover:bg-green-600 transition duration-300 shadow-[0_10px_25px_-5px_rgba(37,211,102,0.5)] transform hover:scale-105 pulse-whatsapp">
+                <i class="fa-brands fa-whatsapp text-2xl mr-3"></i> Falar no WhatsApp Agora
+            </a>
+            <p class="mt-4 text-sm text-blue-200">Atendimento rápido em horário comercial.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-400 py-12 text-center md:text-left border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+                <div class="flex items-center justify-center md:justify-start gap-2 mb-4">
+                    <img src="LOGO - Caixeta-Horizontal.png" alt="Caixeta Materiais de Construção" class="h-10 md:h-12 w-auto object-contain bg-white py-1 px-2 rounded">
+                </div>
+                <p class="text-sm">Tudo para sua obra, do básico ao acabamento.</p>
+            </div>
+            
+            <div class="text-sm">
+                <p><i class="fa-solid fa-location-dot mr-2"></i> Itapaci - GO</p>
+                <p class="mt-1"><i class="fa-solid fa-envelope mr-2"></i> contato@caixetamateriais.com.br</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-8 pt-8 border-t border-gray-800 text-sm text-center">
+            &copy; 2026 Caixeta Materiais de Construção. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <a href="https://wa.me/556298296751?text=Ol%C3%A1!%20Acessei%20a%20p%C3%A1gina%20de%20acabamentos%20e%20gostaria%20de%20falar%20com%20um%20especialista%20para%20ver%20o%20cat%C3%A1logo%20e%20fazer%20um%20or%C3%A7amento." 
+       target="_blank" 
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:bg-green-600 transition-colors duration-300 pulse-whatsapp"
+       aria-label="Falar conosco no WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
